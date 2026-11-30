@@ -34,7 +34,7 @@ little details:
 - Every 74HC595 has a 100nF capacitor (C1 to C9) right next to its power pins.
 - SPI_OE has a 10kΩ pull-up (R81), so all outputs stay off while the ESP32 is booting.
 
-![Shift Registers and Layer Drivers](images/Controllign%20IC.png)
+![Shift Registers and Layer Drivers](images/Controlling%20IC.png)
 ![Shift Registers and Layer Drivers](images/Row.png)
 
 ## Microphone
