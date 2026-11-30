@@ -65,7 +65,6 @@ I want to keep the display refresh on one core and the audio work on the other, 
 2. **Build the controller**. Solder all the electronics on a dot PCB or perfboard.
 3. **Place the first layer**. Print the holding plate. Set the first LED layer on it. It becomes the base that the cube is built up from, and it gets glued to the main body later. The plate has thin holes for the vertical wires, so pass them through as you stack the layers. ![Support Plate](images/support.png)
 4. **Close it up**. Pass the wires through the holes in the main body and glue the holding plate in place. Solder the connections to the dot board. Finally, close the box from the bottom with glue. 
-
 ![Main Body](images/main.png)
 ![Main Body](images/main2.png)
 ![Body Cover](images/Bottom.png)
