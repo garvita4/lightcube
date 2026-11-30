@@ -1,16 +1,17 @@
-Item,Qty,Supplier,Cost/item,Total Cost,link
-LED,6,Makerbazar,$1.16,$6.96,https://makerbazar.in/products/dip-led-5mm-oval-shape?variant=42130076696816
-ESP32,1,robu,$4.67,$4.67,https://robu.in/product/esp-wroom-32-esp32-wifi-bt-ble-mcu-module/
-74HC595,9,hubtronic,$0.19,$1.71,https://hubtronics.in/1181
-TIP127,8,quartzcomponents,$0.01,$0.08,https://quartzcomponents.com/products/tip127-darlington-pnp-transistor-to-220
-INMP441 MEMS,1,robu,$1.59,$1.59,https://robu.in/product/inmp441-mems-high-precision-omnidirectional-microphone-module-i2s/
-5V 5A adapter,1,quartzcomponents,$4.55,$4.55,https://quartzcomponents.com/products/5v-5a-power-supply-charger-25w-smps-adapter
-Dot board,1,makerbazar,$0.42,$0.42,https://makerbazar.in/products/general-purpose-solderable-vero-board?variant=48251196834032
-220 ohm,64,robu,$0.01,$0.64,https://robu.in/product/1-month-warranty-1209/
-1k ohm,8,robu,$0.01,$0.08,https://robu.in/product/1k-ohm-1w-metal-film-resistor-pack-of-40/
-screw terminal,1,robu,$0.11,$0.11,https://robu.in/product/kf301-2-pin-5-08mm-pitch-plug-in-screw-terminal-block-connector-pack-of-5/
-capcitor,2,robu,$0.01,$0.02,https://robu.in/product/hy1c102m100170cd288-hyncdz-1000uf-16v-65m%cf%89100khz-%c2%b120-1-35a100khz-plugind10xl17mm-aluminum-electrolytic-capacitors-leaded-rohs/
-100n,10,robu,$0.01,$0.10,https://robu.in/product/100nf-50v-disc-capacitor/
-10k ohm,1,robu,$0.01,$0.01,https://robu.in/product/10k-ohm-0-25w-metal-film-resistor-pack-of-100/
-case,1,printing legion,$10.00,$10.00,https://printlegion.hackclub.com/
-Estimated total shipping,1,,,$0.00,
+Part,Description / Role,Qty,Unit Price,Total,Vendor,Link
+ESP32,esp32,1,$4.87,$4.87,robu.in,https://robu.in/product/esp32-38pin-development-board-wifibluetooth-ultra-low-power-consumption-dual-core/
+LEDs,leds,26,$0.25,$6.50,makerbazaar.in,https://makerbazar.in/products/5mm-round-top-clear-diffused-type?variant=46269726884080
+74HC595,ic,9,$0.21,$1.89,robu.in,https://robu.in/product/74hc595-8-bit-serial-to-parallel-shift-register-ic-74595-ic-dip-16-package/
+TIP127,transistor,8,$0.21,$1.68,robu.in,https://robu.in/product/tip127-darlington-pnp-transistor-pack-of-4/
+INMP441 MEMS,mic,1,$1.52,$1.52,robu.in,https://robu.in/product/inmp441-mems-high-precision-omnidirectional-microphone-module-i2s/
+5V 5A Adapter,25W SMPS Power Supply,1,$4.55,$4.55,quartz,https://quartzcomponents.com/products/5v-5a-power-supply-charger-25w-smps-adapter
+Dot / Vero Board,Prototyping & Soldering Board,1,$0.42,$0.42,makerbazaar,https://makerbazar.in/products/general-purpose-solderable-vero-board?variant=48251196834032
+220Ω Resistor,Column Current Limiting Resistors,64,$0.01,$0.64,robu.in,https://robu.in/product/1-month-warranty-1209/
+1kΩ Resistor,Transistor Base Resistors,8,$0.01,$0.08,robu.in,https://robu.in/product/1k-ohm-1w-metal-film-resistor-pack-of-40/
+Screw Terminal,2-Pin 5.08mm Power Input,1,$0.11,$0.11,robu.in,https://robu.in/product/kf301-2-pin-5-08mm-pitch-plug-in-screw-terminal-block-connector-pack-of-5/
+1000µF 16V Cap,Bulk Power Filtering Capacitors,2,$0.01,$0.02,robu.in,https://robu.in/product/hy1c102m100170cd288-hyncdz-1000uf-16v-65m%cf%89100khz-%c2%b120-1-35a100khz-plugind10xl17mm-aluminum-electrolytic-capacitors-leaded-rohs/
+100nF Capacitor,IC Decoupling Ceramic Capacitors,10,$0.01,$0.10,robu.in,https://robu.in/product/100nf-50v-disc-capacitor/
+10kΩ Resistor,SPI_OE Pull-Up Resistor,1,$0.01,$0.01,robu.in,https://robu.in/product/10k-ohm-0-25w-metal-film-resistor-pack-of-100/
+3D Printed Case,Base Enclosure for Electronics,1,$10.00,$10.00,Printing Legion,https://printlegion.hackclub.com/
+Tax & Shipping,For the whole order,-,-,$0.00,-,
+Total,,,,$32.39,,
