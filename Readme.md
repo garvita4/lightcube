@@ -6,6 +6,10 @@
 LED-BoX is an 8x8x8 LED cube (512 LEDs) run by an ESP32-WROOM-32. It can listen to the sound in a room through an INMP441 microphone and turn it into patterns on the cube. The plan is to also let it take music over Bluetooth and react to that instead.
 I built the circuit around shift registers so the ESP32 only needs a few pins to control all 512 LEDs. Everything below explains how the hardware is put together and how to build the cube yourself.
 
+##  Collaboration & Attribution
+
+I built this with my friend **Mr. Chronos** (https://github.com/Chronos-03/LED-box). We worked side by side on our own projects, that's why our files look so similar.
+
 ---
 
 ## How the schematic is organised
